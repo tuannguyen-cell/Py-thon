@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>Our Products</h1>
+    <a href="{% url 'cart_view' %}" class="btn btn-success mb-3">Xem giỏ hàng</a>
+    <div class= "row">
+        {% for product in products %}
+            <div class="col">
+                <div class="card" style="width: 18rem;">
+                    <img class="card-img-top" src="{{product.image_url}}" alt="Card image cap">
+                    <div class="card-body">
+                        <h5 class="card-title">{{product.name}}</h5>
+                        <p class="card-text d-flex justify-content-between">
+                            <span>Giá: ${{product.price}}</span>
+                            <span>sl: {{product.stock}}</span>
+                        </p>                       
+                        <a href="{% url 'add_to_cart' product.id %}" class="btn btn-primary">Thêm vào gỏi hàng</a>
+                    </div> 
+                </div>
+            </div>
+        {%endfor%}
+    </div>
+{% endblock %}
