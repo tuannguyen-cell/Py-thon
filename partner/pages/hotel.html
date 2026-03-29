@@ -1,0 +1,24 @@
+<div>
+  <h2>Quản lý khách sạn</h2>
+
+  <!-- Nút chuyển -->
+  <div class="tab-btns">
+    <button onclick="showTab('add')">➕ Thêm khách sạn</button>
+    <button onclick="showTab('select')">📋 Chọn khách sạn</button>
+  </div>
+
+  <!-- Thêm khách sạn -->
+  <div id="addHotel" class="tab-content">
+    <input id="name" placeholder="Tên khách sạn">
+    <input id="address" placeholder="Địa chỉ">
+    <textarea id="desc" placeholder="Mô tả"></textarea>
+    <button onclick="addHotel()">Lưu</button>
+  </div>
+
+  <!-- Chọn khách sạn -->
+  <div id="selectHotel" class="tab-content" style="display:none;">
+    <select id="hotelList"></select>
+    <button onclick="chooseHotel()">Chọn</button>
+  </div>
+
+</div>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!--cau truc cua 1 file html chi gom 1 the html-->>
+<!--trong the htlm gom 2 phan la head va body-->
+<!--cac loai the chinh trong htlm-->
+<!--
+1. h1 - h6 : heading lam tieu de trong web, noi dung van ban trong web
+2. p : page trang
+3. img : la the honh anh  <img src="" alt=""> alt khong bat buoc se hien khi src bi loi
+4. a : anchor dung de neo lien ket den cac trang khac
+5. ul, li : unordered list, list item
+6. table : la the bang trong do gom thead va tbody
+7. input : nhap vao du lieu
+8. button : tao nut 
+9. div : tao khoi bao quanh noi dung 
+-->
+<!--atribute : la thuoc tinh trong the -->
+
+<!--
+cac cach them css cho html
+1. Internal : them the style vao trong head
+2. external : them file css vao ben ngoai va link vao
+3. Inline : them thuoc tinh style css vao trong the
+-->
+
+<html> 
+    <head>
+        <title>web cua van tuan</title> <!-- the tieu de-->
+        <meta charset="utf-8">
+        <!-- internal css
+            <style>
+                h1 {
+                    corlor : red;
+                }
+            </style>
+        -->
+            
+        <!-- external css
+            <link rel="stylesheet" href="cssfile.css">
+        -->
+        <link rel="stylesheet" href="cssfile.css">
+    </head>
+    <body>
+        <div>
+            <h1 class="h1" id="tt1">Chiến sự nga u cà leo thang</h1>
+            <p class="p1">Cuộc chiến Nga Ukraine bùng nổ vào tháng 2 năm 2022 khi Nga tiến hành chiến dịch quân sự quy mô lớn nhằm kiểm soát lãnh thổ Ukraine. Nguyên nhân sâu xa bắt nguồn từ tranh chấp địa chính trị, vấn đề NATO mở rộng và sự đối đầu lâu dài giữa hai quốc gia. Cuộc xung đột nhanh chóng trở thành tâm điểm của thế giới, gây ra khủng hoảng nhân đạo nghiêm trọng.</p>
+            <div style="text-align: center;">
+                <img id="precid" class="anhmh" src="hinhanh\IMG_6259[1].jpg" alt="html shop\hinhanh\zelen.jpg">
+                <p>Hình ảnh tổng thống u cà</p>
+            </div>
+            
+            <p class="p1">Ukraine nhận được sự hỗ trợ mạnh mẽ từ phương Tây, đặc biệt là Mỹ và Liên minh châu Âu, với viện trợ quân sự, tài chính và nhân đạo. Nga thì dựa vào nguồn lực nội địa và một số đối tác quốc tế để duy trì chiến dịch. Cuộc chiến không chỉ diễn ra trên chiến trường mà còn trên mặt trận kinh tế, năng lượng và ngoại giao, khiến tình hình toàn cầu biến động.</p>
+            <p class="p1">Hậu quả của chiến tranh là vô cùng nặng nề: hàng triệu người Ukraine phải rời bỏ quê hương, nhiều thành phố bị tàn phá, và nền kinh tế cả hai nước đều chịu tổn thất lớn. Cuộc xung đột cũng làm thay đổi cán cân quyền lực quốc tế, thúc đẩy các quốc gia xem xét lại chiến lược an ninh và liên minh của mình. Tương lai hòa bình vẫn còn nhiều thách thức và phụ thuộc vào nỗ lực ngoại giao của cộng đồng quốc tế.</p>
+            <div style="text-align: center;display: flex; gap: 20px;">        
+                <button class="chuyen" onclick="location.reload()">click to refresh</button>
+                <button class="chuyen" onclick="changeImage()">doi anh</button>             
+                <script>
+                    function changeImage() {
+                        let img = document.getElementById("precid");
+                        if (img.src.includes("hinhanh\IMG_6259[1].jpg")) {
+                            img.src = "hinhanh\zelen.jpg";
+                        } else {
+                            img.src = "hinhanh\IMG_6259[1].jpg";
+                        }
+                    }
+                </script>
+            </div>
+        </div>
+    </body>
+</html>
+

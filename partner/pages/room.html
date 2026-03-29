@@ -1,0 +1,18 @@
+<div>
+  <h2>Quản lý phòng</h2>
+  <h3 id="hotelName"></h3>
+  <input id="type" placeholder="Loại phòng">
+  <input id="price" type="number" placeholder="Giá">
+  <input id="qty" type="number" placeholder="Số lượng">
+  <button onclick="addRoom()">Thêm</button>
+
+  <table>
+    <thead>
+      <tr><th>Loại</th><th>Giá</th><th>Số lượng</th><th>Trạng thái</th><th>Xóa</th></tr>
+    </thead>
+    <tbody id="roomList"></tbody>
+  </table>
+</div>
+
+<script src="../assets/js/room.js"></script>
+<script>renderRooms();</script>

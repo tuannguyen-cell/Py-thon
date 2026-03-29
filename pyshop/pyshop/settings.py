@@ -55,7 +55,7 @@ ROOT_URLCONF = 'pyshop.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [Path(__file__).resolve().parent.parent],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [

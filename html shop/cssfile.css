@@ -1,0 +1,26 @@
+.chuyen{
+
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: rgb(239, 244, 240);
+    transform: scale(1.08);
+    border: none;
+    color: blue;
+}
+
+.anhmh{
+    width: 180px;
+    height: auto;
+    position: relative;
+    right:
+}
+
+.box{
+    width: 50px;
+    height: 50px;
+    color: red;
+    padding: 16px;
+    border: 2px solid yellowgreen ;
+    box-sizing:  border-box;
+}
