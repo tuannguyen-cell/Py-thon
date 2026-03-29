@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title >Partner Dashboard</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<div class="container">
+  <aside class="sidebar">
+    <div>
+      <h2 onclick="reloadPage()" style=" margin-top: 30px;" >Partner</h2>
+    </div>   
+    <ul>
+      <div class="card" onclick="loadPage('dashboard')"> Tổng quan</div>
+      <div class="card" onclick="loadPage('hotel')"> 🏨 Khách sạn</div>
+      <div class="card" onclick="loadPage('room')"> 🛏️ Phòng</div>
+      <div class="card" onclick="loadPage('booking')"> 📅 Đặt phòng</div>
+      <div class="card" onclick="loadPage('status')"> 📊 Trạng thái phòng</div>
+    </ul>
+  </aside>
+
+  <main class="content" id="content">
+    <h1>Chào mừng Partner</h1>
+    <p> Hãy đăng nhập hoặc đăng ký để tiếp tục! </p>
+
+  </main>
+</div>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/hotel.js"></script>
+<script src="assets/js/room.js"></script>
+</body>
+<script src="assets/js/room.js"></script>
+</body>
+</html>
